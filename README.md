@@ -70,14 +70,4 @@ This app is useful for a gym or fitness center that wants to:
 
 This project is a gym management system backend. It helps the gym owner, trainers, and members manage fitness data in one place.
 
-## Future improvements
 
-- Add login/logout API with better auth flow
-- Add email and phone verification
-- Add dashboard for admin
-- Add frontend with React or HTML/CSS
-- Add reports and charts for progress
-
----
-
-If you want, I can also make a more professional version of this README with installation steps and API endpoints.
